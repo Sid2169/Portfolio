@@ -475,6 +475,41 @@ section {
   }
 }
 
+.hero-cta {
+  display: grid;
+  width: 100%;
+  max-width: 41rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  container: hero-cta / inline-size;
+}
+
+.hero-cta-label-short {
+  display: none;
+}
+
+@container hero-cta (max-width: 26rem) {
+  .hero-cta-label-full {
+    display: none;
+  }
+
+  .hero-cta-label-short {
+    display: inline;
+  }
+}
+
+@container hero-cta (max-width: 22rem) {
+  .hero-cta .cta-button .arrow-wrapper {
+    width: 1.75rem;
+    height: 1.75rem;
+    right: 0.5rem;
+  }
+
+  .hero-cta .cta-button:hover .bg-circle {
+    right: 0.5rem;
+  }
+}
+
 /* Hero text slider starts */
 .slide {
   display: inline-block;
