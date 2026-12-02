@@ -101,15 +101,25 @@ const Hero = () => {
                         ))}
                     </div>
 
-                    <div className="flex flex-wrap gap-4">
+                    <div className="hero-cta">
                       <Button
-                        className="md:w-80 md:h-16 w-full h-12"
+                        className="h-12 min-w-0 w-full md:h-16"
                         id="button"
-                        text="See my work"
+                        text={
+                          <>
+                            <span className="hero-cta-label-full whitespace-nowrap">See my work</span>
+                            <span className="hero-cta-label-short whitespace-nowrap">My Work</span>
+                          </>
+                        }
                       />
                       <Button
-                        className="md:w-80 md:h-16 w-full h-12"
-                        text="View Resume"
+                        className="h-12 min-w-0 w-full md:h-16"
+                        text={
+                          <>
+                            <span className="hero-cta-label-full whitespace-nowrap">View Resume</span>
+                            <span className="hero-cta-label-short whitespace-nowrap">Resume</span>
+                          </>
+                        }
                         href="/resume.pdf"
                         outlined
                       />
