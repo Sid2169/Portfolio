@@ -7,7 +7,7 @@
 }
 
 .item {
-  padding-block: clamp(72px, 9vw, 116px);
+  padding-block: clamp(36px, 4.5vw, 58px);
 }
 
 .item + .item {
